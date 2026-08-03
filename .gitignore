@@ -216,3 +216,16 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Project datasets and generated model artifacts
+**/Dataset/
+**/dataset/
+**/datasets/
+**/dataset_raw/
+**/annotations_raw/
+**/makesense_export/
+
+*.pt
+*.pth
+*.ckpt
+*.onnx
